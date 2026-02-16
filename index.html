@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript-project1</title>
+    <style>
+        body {
+            margin: 0px;
+            background-color: beige;
+        }
+
+        .d {
+            display: flex;
+            width: 80%;
+            margin: auto;
+            margin-top: 100px;
+            justify-content: space-between;
+        }
+
+        #d1,
+        #d2,
+        #d3 {
+            border: 5px black solid;
+            background-color: black;
+            border-radius: 20px;
+            height: 200px;
+            width: 200px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            color: beige;
+            font-weight: bolder;
+            font-size: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+        }
+        #b1 {
+            border: 5px black solid;
+            background-color: black;
+            border-radius: 20px;
+            height: 50px;
+            width: 200px;
+            justify-content: center;
+            margin-left: 43.3%;
+            margin-top: 50px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            color: beige;
+            font-weight: bolder;
+            font-size: larger;
+            font-family: sans-serif;
+        }
+
+        #b1:focus {
+            transform: scale(1.05);
+            opacity: 1.9;
+            cursor: pointer;
+            color: red;
+            border: 2px red solid;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="d">
+        <div id="d1" onclick="change1()">0</div>
+        <div id="d2" onclick="change2()">0</div>
+        <div id="d3" onclick="change3()">0</div>
+    </div>
+
+    <button id="b1" onclick="resetElements()">Reset</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
